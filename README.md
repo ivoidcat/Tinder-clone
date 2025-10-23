@@ -132,30 +132,9 @@ npx react-native run-android
 
 ## 💰 Pricing & Purchase
 
-### 🎯 Standard Package - $299
+**Phone:** +44 7999 529473
 
-- Complete source code
-- Basic documentation
-- 30 days email support
-
-### 🚀 Premium Package - $499
-
-- Everything in Standard
-- Admin dashboard included
-- Video call integration
-- 90 days priority support
-- Free updates for 6 months
-
-### 💎 Enterprise Package - $999
-
-- Everything in Premium
-- White-label solution
-- Custom branding
-- Deployment assistance
-- 1 year support & updates
-- Source code ownership
-
----
+**Quick Contact:** [Click here to message us on WhatsApp](https://api.whatsapp.com/send/?phone=447999529473&text=Hi!+I+want+to+purchase+the+Tinder+Clone+source+code&type=phone_number&app_absent=0)
 
 ## 📞 Contact & Purchase
 
