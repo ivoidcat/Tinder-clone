@@ -155,9 +155,13 @@ npx react-native run-android
 - 1 year support & updates
 - Source code ownership
 
+---
+
 ## 📞 Contact & Purchase
 
 Ready to launch your dating app? Get in touch with us today!
+
+---
 
 ### 📱 WhatsApp
 
